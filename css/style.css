@@ -1,0 +1,289 @@
+body{
+    font-family: Montserrat, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+:root{
+    --main-bg: #f7f7f7;
+}
+.main-bg{
+    background-color: var(--main-bg);
+}
+.mpy{
+    max-width: 500px;
+}
+.mpy2{
+    max-width: 850px;
+}
+/* NavBar */
+.navbar ul li .home{
+    border-bottom: 3px solid white;
+}
+
+/* Header */
+#home{
+    background-image:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(../images/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.home-content h5::after{
+    content: ' ';
+    animation: typing 8s infinite alternate !important;
+}
+@keyframes typing {
+    0%{content: '|';}
+    2%{content: 'Designer|';}
+    4%{content: 'Designe|';}
+    6%{content: 'Design|';}
+    8%{content: 'Desig|';}
+    10%{content: 'Desi|';}
+    12%{content: 'Des|';}
+    14%{content: 'De|';}
+    16%{content: 'D|';}
+    18%{content: 'De|';}
+    20%{content: 'Dev|';}
+    22%{content: 'Deve|';}
+    24%{content: 'Devel|';}
+    26%{content: 'Develo|';}
+    28%{content: 'Develop|';}
+    30%{content: 'Develope|';}
+    32%{content: 'Developer|';}
+    34%{content: 'Jerry Daniels|';}
+    36%{content: 'Jerry Daniel|';}
+    38%{content: 'Jerry Danie|';}
+    40%{content: 'Jerry Dani|';}
+    42%{content: 'Jerry Dan|';}
+    44%{content: 'Jerry Da|';}
+    46%{content: 'Jerry D|';}
+    48%{content: 'Jerr|';}
+    50%{content: 'Jer|';}
+    52%{content: 'Je|';}
+    54%{content: ' J|';}
+    56%{content: '|';}
+}
+.home-content .icons i{
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 50%;
+}
+
+/* About */
+
+.box .the-progress {
+    height: 25px;
+    background-color: #f6f6f6;
+    position: relative;
+    border-radius: 6px;
+}
+
+.box .the-progress span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: black;
+}
+.btn1 , .btn2{
+    transition: 0.5s;
+}
+.btn1:hover{
+    background-color: white !important;
+    color: black !important;
+}
+.btn2:hover{
+    background-color: black !important;
+    color: white !important;
+}
+#about .hero-img{
+    position: relative;
+}
+#about .hero-img:after {
+    content: "";
+    width: 80%;
+    height: 80%;
+    position: absolute;
+    left: -30px;
+    bottom: -30px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: -1;
+}
+
+
+
+/* Services */
+.header h1{
+    font-size: 40px;
+    font-weight: 900;
+}
+.header h1 span {
+    position: relative;
+    z-index: 1;
+}
+.header h1::after{
+    content: "";
+    width: 15%;
+    height: 30%;
+    position: absolute;
+    left: 460px;
+    bottom: 30px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    background-position: center center;
+    pointer-events: none;
+}
+
+.services-content h3{
+    font-size: 18px;
+    font-weight: 800;
+}
+.services-content .card-item i{
+    background-color: #f6f6f6;
+    border-radius: 50%;
+    transition: 0.7s all;
+}
+.services-content .card-item:hover i{
+    background-color: black;
+    color: white;
+}
+
+/* Protfolio */
+.layer{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 5px solid rgba(0,0,0,0.2);
+    opacity: 0;
+    transition: 0.7s;
+}
+
+.layer-icons i{
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    transition: 0.7s;
+}
+.layer-icons i:hover{
+    background-color: #f7f7f7;
+    color: black;
+}
+.item:hover .layer{
+    opacity: 1;
+}
+.text{
+    transition: 0.5s;
+    opacity: 0;
+}
+.item:hover .text{
+    top: 0;
+    opacity: 1;
+}
+
+#works .nav-link{
+    color: black;
+    font-weight: 700; 
+}
+#works .nav-link span{
+    border-bottom: 2px solid black;
+    width: fit-content;
+    padding-bottom: 11px;
+}
+#works .nav-link:focus{
+    border-bottom: 2px solid black;
+    width: fit-content;
+    color: black;
+}
+#works .nav-link:hover{
+    color: black;
+}
+/* Clients */
+.w-10{
+    width: 100px;
+}
+.carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #869791;
+}
+.clients .box{ h1{
+    font-weight: 900;
+    font-size: 30px;
+}
+h5{
+    font-size: 15px;
+    font-weight: 600;
+}
+}
+
+
+/* Teams */
+.teams_content{
+    background-color: #5b5b5b;
+}
+.layer_teams{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 5px solid rgba(0,0,0,0.2);
+    opacity: 0;
+    transition: 0.8s;
+}
+.social {
+    left: 100%;
+    transition: 0.8s;
+    i{
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    }
+}
+.social i:hover{
+    background-color: #f7f7f7;
+    color: black;
+    border: 1px solid black;
+}
+.teams-content .box:hover .layer_teams{
+    opacity: 1;
+    transform: rotateY(180deg);
+}
+.teams-content .box img{
+    transition: all 0.4s ease 0s;
+}
+.teams-content .box:hover img{
+    transform: scale(1.2);
+}
+.teams-content .box:hover .social{
+    top: 0;
+}
+
+/* Contact */
+.contact_content .row .inner i{
+    background-color: #f4f4f4;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+.contact_content .row .inner:hover i{
+    background-color: black;
+    color: #f6f6f6;
+}
+input[type=Name], input[type=Email]{
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+}
+textarea[name=message]{
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+}
+.contact_content button{
+    background-color: #1c1c1c;
+    color: #eee;
+    transition: 0.5s all;
+}
+.contact_content button:hover{
+    background-color: white;
+    color:#5b5b5b;
+    border: 1px solid black;
+}
